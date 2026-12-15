@@ -90,11 +90,11 @@ https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/bilinovel-like.j
 
 在阅读 App 的「书源管理」中选择「网络导入」，粘贴下方 GitHub Raw 地址。更新已有书源时，选择覆盖「轻小说文库」。
 
-- [GitHub Raw（可能需要翻墙）](yuedu://booksource/importonline?src=https://raw.githubusercontent.com/Kuriazz/source-j-legado/main/wenku.json)
+- [GitHub Raw（可能需要翻墙）](yuedu://booksource/importonline?src=https://raw.githubusercontent.com/Kuriazz/source-j-legado/refs/heads/main/wenku.json)
 ```
-https://raw.githubusercontent.com/Kuriazz/source-j-legado/main/wenku.json
+https://raw.githubusercontent.com/Kuriazz/source-j-legado/refs/heads/main/wenku.json
 ```
-- [jsDelivr](yuedu://booksource/importonline?src=https://fastly.jsdelivr.net/gh/Kuriazz/source-j-legado@main/wenku.json)
+- [jsDelivr（缓存更新可能有延迟）](yuedu://booksource/importonline?src=https://fastly.jsdelivr.net/gh/Kuriazz/source-j-legado@main/wenku.json)
 ```
 https://fastly.jsdelivr.net/gh/Kuriazz/source-j-legado@main/wenku.json
 ```
