@@ -86,24 +86,24 @@ https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/bilinovel-like.j
 
 ## 轻小说文库
 
-### 导入地址（如需一键导入，请从 [Github Pages](https://source.jwyihao.top) 打开本页面，并且需要浏览器支持跳转第三方链接）
+### 导入地址
 
-- [GitHub Raw（可能需要翻墙）](yuedu://booksource/importonline?src=https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/wenku.json)
+在阅读 App 的「书源管理」中选择「网络导入」，粘贴下方 GitHub Raw 地址。更新已有书源时，选择覆盖「轻小说文库」。
+
+- [GitHub Raw（可能需要翻墙）](yuedu://booksource/importonline?src=https://raw.githubusercontent.com/Kuriazz/source-j-legado/main/wenku.json)
 ```
-https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/wenku.json
+https://raw.githubusercontent.com/Kuriazz/source-j-legado/main/wenku.json
 ```
-- [GitHub Proxy](yuedu://booksource/importonline?src=https://ghp.ci/https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/wenku.json)
+- [jsDelivr](yuedu://booksource/importonline?src=https://fastly.jsdelivr.net/gh/Kuriazz/source-j-legado@main/wenku.json)
 ```
-https://ghp.ci/https://raw.githubusercontent.com/jiwangyihao/source-j-legado/main/wenku.json
-```
-- [jsDelivr](yuedu://booksource/importonline?src=https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/wenku.json)
-```
-https://fastly.jsdelivr.net/gh/jiwangyihao/source-j-legado@main/wenku.json
+https://fastly.jsdelivr.net/gh/Kuriazz/source-j-legado@main/wenku.json
 ```
 
 ### 其他说明
 
-需要登录
+搜索和发现需要登录。打开「轻小说文库」的书源登录页，在官网完成验证和登录后返回阅读。
+
+直接输入书名搜索，例如 `玩乐关系`。按作者搜索可输入 `作者：葵关南`，已知书籍编号时可输入 `ID:3988`。
 
 ## lk轻之国度
 
